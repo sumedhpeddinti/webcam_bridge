@@ -1,0 +1,1 @@
+/home/sum/Desktop/rsai/.venv/bin/python /home/sum/Desktop/rsai/test/esp32_webcam_bridge.py --port /dev/ttyUSB0 --baud 115200 --camera 0 --out /home/sum/Desktop/rsai/test/captures --webhook "https://koushik9964.app.n8n.cloud/webhook/4f152701-a5e0-4e96-b3ca-7e685cf1594c"
