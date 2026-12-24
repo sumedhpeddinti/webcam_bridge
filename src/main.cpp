@@ -5,6 +5,12 @@
 #include <WiFiClientSecure.h>
 #include <Wire.h>
 
+#if __has_include("secrets.h")
+#include "secrets.h"
+#else
+#error "Copy include/secrets.example.h to include/secrets.h and fill in your own values"
+#endif
+
 constexpr uint8_t SDA_PIN = 21;
 constexpr uint8_t SCL_PIN = 22;
 
@@ -13,10 +19,6 @@ constexpr float RESET_LUX = 180.0f;
 constexpr unsigned long SAMPLE_INTERVAL_MS = 500;
 constexpr unsigned long WIFI_RETRY_MS = 10000;
 constexpr unsigned long SENSOR_RETRY_MS = 3000;
-
-const char *WIFI_SSID = "Vardhan";
-const char *WIFI_PASSWORD = "nvidia@69";
-const char *WEBHOOK_URL = "https://koushik9964.app.n8n.cloud/webhook/4f152701-a5e0-4e96-b3ca-7e685cf1594c";
 
 BH1750 lightMeter;
 bool sensorReady = false;

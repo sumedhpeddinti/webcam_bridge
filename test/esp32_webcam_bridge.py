@@ -1,4 +1,5 @@
 import argparse
+import os
 import datetime as dt
 import re
 import time
@@ -109,8 +110,9 @@ def main() -> None:
     parser.add_argument("--out", default="test/captures", help="Folder to save captured images")
     parser.add_argument(
         "--webhook",
-        default="https://koushik9964.app.n8n.cloud/webhook/4f152701-a5e0-4e96-b3ca-7e685cf1594c",
-        help="n8n webhook URL",
+        default=os.environ.get("N8N_WEBHOOK_URL"),
+        required="N8N_WEBHOOK_URL" not in os.environ,
+        help="n8n webhook URL (or set N8N_WEBHOOK_URL)",
     )
     args = parser.parse_args()
 

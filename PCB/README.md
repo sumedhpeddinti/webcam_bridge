@@ -41,7 +41,7 @@ A clear cover changes the reading. After fitting the case, check the measured lu
 
 ## Security
 
-This repository is public and contains an n8n webhook address in the code and in the file `kaat`. Anyone can trigger it. Create a new address in n8n and keep it out of the repository.
+The Wi-Fi details and n8n webhook address go in `include/secrets.h`, which git ignores. Anyone who has the webhook address can trigger it, so keep it out of the repository.
 
 ## Printing and assembly
 

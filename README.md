@@ -33,16 +33,19 @@ These are computer renders. The board has not been built yet.
 - BH1750 SCL -> ESP32 GPIO22
 
 ## Edit these values
-In [src/main.cpp](src/main.cpp):
+Copy `include/secrets.example.h` to `include/secrets.h` and set:
 - `WIFI_SSID`
 - `WIFI_PASSWORD`
-- `THRESHOLD_LUX` if needed
+- `WEBHOOK_URL`
+
+Git ignores `secrets.h`, so your values stay on your computer.
+
+In [src/main.cpp](src/main.cpp), change `THRESHOLD_LUX` if needed.
 
 ## Build and upload
 Use PlatformIO for the ESP32 project.
 
 ## Notes
-- The webhook URL is already set to your n8n test webhook.
 - If n8n is in test mode, the workflow usually must be actively listening to accept the request.
 - The code uses HTTPS with `setInsecure()` so it can connect without installing a CA certificate.
 

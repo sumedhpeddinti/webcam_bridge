@@ -28,7 +28,7 @@ python test/webcam_capture_test.py \
   --camera 0 \
   --out test/captures \
   --lux 250 \
-  --webhook "https://koushik9964.app.n8n.cloud/webhook/4f152701-a5e0-4e96-b3ca-7e685cf1594c"
+  --webhook "https://YOUR-N8N-HOST/webhook/YOUR-ID"
 ```
 
 ## ESP32-triggered webcam capture (no Flask)
@@ -45,7 +45,7 @@ python test/esp32_webcam_bridge.py \
   --baud 115200 \
   --camera 0 \
   --out test/captures \
-  --webhook "https://koushik9964.app.n8n.cloud/webhook/4f152701-a5e0-4e96-b3ca-7e685cf1594c"
+  --webhook "https://YOUR-N8N-HOST/webhook/YOUR-ID"
 ```
 
 Behavior:
