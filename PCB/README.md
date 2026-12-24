@@ -2,7 +2,8 @@
 
 A board and wall-mountable case for the ESP32 and BH1750 light sensor. The pins match the firmware (SDA GPIO 21, SCL GPIO 22).
 
-![Board](images/pcb-top.png)
+![Board](images/pcb-3d.png)
+![Layer by layer](images/layer-by-layer.gif)
 ![Case](images/enclosure-exploded.png)
 
 ## Status
@@ -13,19 +14,19 @@ Design v1.0. **It has not been built yet.** KiCad's electrical and layout checks
 
 | Path | What it is |
 |---|---|
-| `pcb/lux-trigger.kicad_pro` | KiCad 9 project (schematic and board) |
-| `pcb/lux-trigger-schematic.pdf` | Schematic to read without KiCad |
-| `pcb/fab/lux-trigger-gerbers.zip` | Upload this to the PCB manufacturer |
-| `pcb/fab/lux-trigger-bom.csv` | Parts list |
-| `pcb/fab/lux-trigger-positions.csv` | Part positions for machine assembly |
-| `pcb/fab/lux-trigger.step` | 3D model of the board |
+| `lux-trigger.kicad_pro` | KiCad 9 project (schematic and board) |
+| `lux-trigger-schematic.pdf` | Schematic to read without KiCad |
+| `fab/lux-trigger-gerbers.zip` | Upload this to the PCB manufacturer |
+| `fab/lux-trigger-bom.csv` | Parts list |
+| `fab/lux-trigger-positions.csv` | Part positions for machine assembly |
+| `fab/lux-trigger.step` | 3D model of the board |
 | `enclosure/*.stl`, `*.step` | Printable case, and editable versions |
 
 ## Ordering the board
 
 2 layers, 1.6 mm, 1 oz copper. Smallest track and gap 0.15 mm, smallest drill 0.3 mm.
 
-KiCad has no 3D model for some parts (such as the USB-C socket), so they are missing from the pictures and the STEP file. They are in the parts list.
+KiCad has no 3D model for a few parts (such as the USB-C socket). The simple shapes in `3dmodels/` stand in for them in the pictures and the STEP file. They show size and position only.
 
 ## Connections
 

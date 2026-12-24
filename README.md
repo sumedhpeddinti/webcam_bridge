@@ -2,6 +2,24 @@
 
 This project reads light from a BH1750 on an ESP32 and triggers an n8n webhook when lux crosses the threshold.
 
+## PCB
+
+![Finished board](PCB/images/pcb-3d.png)
+
+66 x 58 mm, 2 layers. ESP32 with USB-C and a socket for the GY-302 (BH1750) light sensor.
+
+**Layer by layer** ([video](PCB/images/layer-by-layer.mp4))
+
+![Layer by layer, from outline to finished board](PCB/images/layer-by-layer.gif)
+
+| Top | Bottom |
+|---|---|
+| ![Top](PCB/images/pcb-top.png) | ![Bottom](PCB/images/pcb-bottom.png) |
+
+[Build guide](PCB/README.md) · [Schematic](PCB/lux-trigger-schematic.pdf) · [Gerbers](PCB/fab/lux-trigger-gerbers.zip) · [Parts list](PCB/fab/lux-trigger-bom.csv) · [printable wall-mount case](PCB/enclosure)
+
+These are computer renders. The board has not been built yet.
+
 ## What it does
 - Reads BH1750 via I2C on ESP32
 - Watches for lux >= 200
