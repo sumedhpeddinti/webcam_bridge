@@ -1,0 +1,3 @@
+(version 1)
+(rule "Power width" (condition "A.NetClass == 'Power' && !A.insideCourtyard('J1') && !A.insideCourtyard('U2')") (constraint track_width (min 0.499mm)))
+(rule "Gnd width" (condition "A.NetClass == 'Gnd' && !A.insideCourtyard('J1') && !A.insideCourtyard('U2')") (constraint track_width (min 0.399mm)))
